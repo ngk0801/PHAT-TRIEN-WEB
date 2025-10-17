@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Math Buttons Calculator</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <table class="calc-table" role="grid" aria-label="Calculator">
+      <tbody>
+        <tr>
+          <th scope="row"><label for="input-a">a:</label></th>
+          <td><input id="input-a" type="number" step="any" inputmode="decimal" placeholder="Enter a" value="30" /></td>
+        </tr>
+        <tr>
+          <th scope="row"><label for="input-b">b:</label></th>
+          <td><input id="input-b" type="number" step="any" inputmode="decimal" placeholder="Enter b" value="45" /></td>
+        </tr>
+        <tr>
+          <th scope="row"><label for="input-c">c:</label></th>
+          <td><input id="input-c" type="number" step="any" inputmode="decimal" placeholder="Enter c" value="90" /></td>
+        </tr>
+        <tr>
+          <th scope="row">Result:</th>
+          <td><output id="result" aria-live="polite"></output></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="btn-row">
+      <button id="btn-max" type="button">MAX</button>
+      <button id="btn-min" type="button">MIN</button>
+      <button id="btn-sin" type="button">sin(a)</button>
+      <button id="btn-cos" type="button">cos(a)</button>
+      <button id="btn-pow" type="button">a^b</button>
+    </div>
+
+    <div class="options">
+      <label class="checkbox">
+        <input id="deg-mode" type="checkbox" checked />
+        Degrees mode
+      </label>
+      <span class="error" id="error" role="alert"></span>
+    </div>
+  </main>
+
+  <script defer src="app.js"></script>
+</body>
+</html>
